@@ -127,7 +127,7 @@ veld login --server grpc://your-coord:50051`}
             For the ~15% where direct connection fails (symmetric NAT behind symmetric NAT),
             peers fall back to the relay — never through the coordination server. The relay
             forwards encrypted traffic and sees connection metadata (IPs, timing, volume), not
-            content. The relay server is open source (cmd/veld-relay).
+            content. The relay server source is available under BSL 1.1 (cmd/veld-relay).
           </p>
         </section>
 

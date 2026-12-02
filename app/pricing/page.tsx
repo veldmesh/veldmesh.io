@@ -65,7 +65,7 @@ const faq = [
   },
   {
     q: "Is the daemon open source?",
-    a: "Yes. The daemon and wire protocol are MIT licensed. You can read the source, audit the Noise IK implementation, fork it, and embed it in your own products.",
+    a: "Yes. The daemon and wire protocol are MIT licensed. You can read the source, audit the Noise IK implementation, fork it, and embed it in your own products. The coordination and relay servers are source-available under the Business Source License 1.1.",
   },
 ]
 

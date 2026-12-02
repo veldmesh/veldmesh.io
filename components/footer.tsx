@@ -11,7 +11,7 @@ export function Footer() {
               &copy; 2026 Ironfeast Media, LLC. All rights reserved.
             </p>
             <p className="text-xs text-slate-400">
-              Veldmesh is a product of Ironfeast Media, LLC. Daemon &amp; CLI are MIT/BSL licensed.
+              Veldmesh is a product of Ironfeast Media, LLC. Daemon &amp; CLI are MIT licensed; coordination and relay servers are source-available (BSL 1.1).
             </p>
           </div>
           <div className="flex items-center gap-6">

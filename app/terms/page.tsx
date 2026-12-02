@@ -75,8 +75,9 @@ export default function TermsPage() {
           <h2>7. Open Source Software</h2>
           <p>
             The Veldmesh daemon and CLI are released under the MIT License. The coordination
-            server is released under the Business Source License 1.1 (BSL-1.1). Your use of those
-            components is additionally governed by those licenses.
+            server and the relay server are source-available under the Business Source License 1.1
+            (BSL-1.1), which is not an open source license. Your use of those components is
+            additionally governed by those licenses.
           </p>
 
           <h2>8. Intellectual Property</h2>

@@ -33,11 +33,11 @@ const sections: { icon: typeof Lock; title: string; body: ReactNode[]; detail: s
         For the ~15% where direct connection fails (symmetric NAT behind symmetric NAT),
         peers fall back to the relay — never through the coordination server. The relay
         forwards encrypted traffic and sees connection metadata (IPs, timing, volume),
-        never content. The relay server is open source (cmd/veld-relay).
+        never content. The relay server source is available under BSL 1.1 (cmd/veld-relay).
       </>,
     ],
     detail:
-      "The coordination server never relays data-plane traffic. The relay (cmd/veld-relay) is open source and runs separately from the coordination server.",
+      "The coordination server never relays data-plane traffic. The relay (cmd/veld-relay, source-available under BSL 1.1) runs separately from the coordination server.",
   },
   {
     icon: RouteOff,
