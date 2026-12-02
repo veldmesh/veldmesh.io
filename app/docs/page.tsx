@@ -110,8 +110,8 @@ veld login --server grpc://your-coord:50051`}
             </pre>
           </div>
           <p className="mt-4 text-sm text-slate-500">
-            Self-hosted installs operate under Free-tier limits (5 machines, 1 network). Upgrade by
-            connecting to the managed cloud or running the managed coord server.
+            The community-edition coordination server ships with default limits of 5 machines and 1
+            network. They are set in the source (coord/ce), which is available under BSL 1.1.
           </p>
         </section>
 
